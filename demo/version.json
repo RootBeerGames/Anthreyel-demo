@@ -1,12 +1,15 @@
 {
- "version": "0.53.1",
- "title": "New Music",
- "pck": "demo/anthreyel-0.53.1.pck",
- "size": 12291692,
- "sha256": "58b13ef2d644082b41556cd9b46efafc1cb8f47495e9256b7bb13a1daa2dbe28",
+ "version": "0.54.0",
+ "title": "Controllers, Outlines and the Mossy Caves",
+ "pck": "demo/anthreyel-0.54.0.pck",
+ "size": 12309348,
+ "sha256": "ef8fe4a75ae30d05986f93c5cc474018ef8efeff6dfb89fcddb8912cad346a49",
  "engine": "4.7.2",
  "notes": [
-  "All six music tracks are rewritten as composed pieces with real melodies and sections, instead of notes picked at random: the title, Emberhold, the Laboratory and Mossy Caves, the Burning Halls and Crypts, the Frozen Heights, and the guardian fights.",
-  "New instruments: bowed viola and cello with vibrato and a wooden body, a breathy flute, harp, nylon guitar, horns, celesta, choir, taiko and timpani, placed left and right in a cave-like room. The loops are seamless."
+  "Controller support. Left stick moves, right stick aims (otherwise skills aim at the nearest enemy ahead). A attacks, or picks up / uses whatever is right by you; X is your right-click skill; Y, B, RB and RT are Q, W, E and R; LB swaps the hotbar row; the D-pad drinks potions, cycles the loot filter and hides items; L3 runs, R3 zooms, Back opens the inventory, Start the menu, LT is the Sollari's Overload. In any window the left stick moves a cursor (A click, X right-click, B back, right stick scrolls). The full list is under Options, Controls.",
+  "Heroes and monsters have a thin dark outline so they stand out from the floor. Options, Accessibility: Character outlines (Off, Thin, Normal, Thick).",
+  "Colour-blind mode (Options, Accessibility): a correction over the whole screen for protanopia, deuteranopia or tritanopia, with a strength slider.",
+  "Heroes and monsters are lit in soft painted steps, with a rim of the area's own light (green in the caves, ember in the Burning Halls, icy in the Heights).",
+  "The Mossy Caves: moss in the joints and patches of the floor, still puddles, moss hanging from the walls and glowing fungus on the damp stone, and a greener haze."
  ]
 }
