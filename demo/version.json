@@ -1,21 +1,18 @@
 {
- "version": "0.56.0",
- "title": "The Reactions Rework",
- "pck": "demo/anthreyel-0.56.0.pck",
- "size": 12426300,
- "sha256": "3027b1e24f631e354c5faff7145ffc761733e192874b6972948d6c05f327cc82",
+ "version": "0.56.1",
+ "title": "Safe Saves and Smoother Climbs",
+ "pck": "demo/anthreyel-0.56.1.pck",
+ "size": 12462548,
+ "sha256": "b88057d07b30bfa978e0482afcbe25de6e701ccb3ff893dc16185e0b226d9c35",
  "engine": "4.7.2",
  "notes": [
-  "Every pair of elements now has its own reaction. New: Thermal Shock (Fire + Ice cracks the enemy: more physical damage), Flash Freeze, Fire Whirl, Sunfire, Hellfire, Blizzard, Rime Ward, Soul Freeze, Squall, Baptism, Undertow, Ball Lightning, Smite, Haunt, Tailwind, Shade Gale (Terrified), Sacred Ground and Grave Hands. Steam Burst is Fire + Water and leaves a cloud that makes enemies miss.",
-  "Residues and compounds: steam, lava, mud and hallowed ground can be hit with a third element. Thunderhead, Hail, Obsidian, Ash Cloud, Kiln, Frozen Mire, Desecration, Arc Flash, Magnetize, Shatterstorm, Exorcism and Brimstone Fumes.",
-  "Elemental monsters carry their element, so your first hit reacts at once. Their counter element breaks the affix for a while (Water douses Fire, Fire thaws Ice, Earth grounds Lightning...).",
-  "Cascade: every different reaction the party sets off adds a step (the pips at the top of the screen): +4% reaction damage each. At 5 it turns Prismatic (15% wider, longer and stronger); at 10, the APEX: for 6s reactions don't use up the element.",
-  "The Alchemist: all 55 dual forms have their own effect now (Glacier Tide raises an ice wall, Mirror Pool throws your next brew back, Sandstorm Pillar swallows enemy shots, Seraph Sigil blocks hits, Void Gate erases the weak...).",
-  "Pure brews: 3 of one element and nothing else make Sunburst, Absolute Zero, Storm Cage, Deluge, Cyclone, Landslide, Sanctum, Abyss, Pestilence, Polymorph Field or Serpent's Nest.",
-  "The last essence in the bottle is its Finish (Hold, Arc, Ripple, Drift, Echo, Fang...), and a leftover element at x3 saturates as a rider and gains something more.",
-  "Misbrews cause an accident from the element that overflowed (Flashover, Frozen Flask, Static Discharge, Sinkhole...). Accidents only hurt the Alchemist who threw them.",
-  "10 new Great Works: Calcination, Dissolution, Coagulation, Sublimation, Fermentation, Separation, Conjunction, Projection, Ouroboros and Prima Materia (8 different elements, one each).",
-  "Topping up: a Potion that lands in your own Mix clouds drinks up to 2 of them into the brew. Reagent: allies' elements on enemies your bottle hit set off a 25% echo of it.",
-  "Crystal Lattice now lines up with your throw, and the Arcane rider's echo is fixed (no luck involved). The Game Guide's Elemental Reactions, Alchemist and Recipe Book pages cover everything."
+  "The R skill is back: the Relics button had been sitting on top of it (and part of E). The bar at the bottom has been laid out again, and unspent attribute points now show on the Gear button.",
+  "Much smoother high Ascensions: monsters far away from everyone sleep until somebody comes near, instead of all of them thinking at once.",
+  "Your heroes and stash are safer: every save keeps the one before it as a backup, and a damaged file is restored from it by itself.",
+  "Pausing (Esc, playing alone) pauses everything: cooldowns, buffs, freezes and delayed hits used to carry on.",
+  "Rogue: Whirling Blades and Death Lotus deal damage again (they dealt none).",
+  "Sollari: Critical Mass could set itself off over and over on enemies standing close together. The same enemy can now reach it once every 2 seconds.",
+  "Playing together: everyone needs the same version, and the game now says so when they differ.",
+  "Wind, water and earth skills have their own sounds. Heroes in the menus face you. Options lists every key."
  ]
 }
