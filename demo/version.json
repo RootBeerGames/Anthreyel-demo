@@ -1,18 +1,18 @@
 {
- "version": "0.56.1",
- "title": "Safe Saves and Smoother Climbs",
- "pck": "demo/anthreyel-0.56.1.pck",
- "size": 12462548,
- "sha256": "b88057d07b30bfa978e0482afcbe25de6e701ccb3ff893dc16185e0b226d9c35",
+ "version": "0.57.0",
+ "title": "The Parry",
+ "pck": "demo/anthreyel-0.57.0.pck",
+ "size": 12477748,
+ "sha256": "3119bc18d9e28f7d5d93b7bbc26e3775b53955b6b4c85678a733241147aafaaa",
  "engine": "4.7.2",
  "notes": [
-  "The R skill is back: the Relics button had been sitting on top of it (and part of E). The bar at the bottom has been laid out again, and unspent attribute points now show on the Gear button.",
-  "Much smoother high Ascensions: monsters far away from everyone sleep until somebody comes near, instead of all of them thinking at once.",
-  "Your heroes and stash are safer: every save keeps the one before it as a backup, and a damaged file is restored from it by itself.",
-  "Pausing (Esc, playing alone) pauses everything: cooldowns, buffs, freezes and delayed hits used to carry on.",
-  "Rogue: Whirling Blades and Death Lotus deal damage again (they dealt none).",
-  "Sollari: Critical Mass could set itself off over and over on enemies standing close together. The same enemy can now reach it once every 2 seconds.",
-  "Playing together: everyone needs the same version, and the game now says so when they differ.",
-  "Wind, water and earth skills have their own sounds. Heroes in the menus face you. Options lists every key."
+  "Shields can parry: a quarter of the melee blows you block are turned aside. Small enemies are stunned for 1.5 seconds. Bosses are left open for 5 seconds, and your next attack or spell on them is a guaranteed critical hit (a Riposte).",
+  "Champions, Elites and Uniques get both: a short stun, and they're left open.",
+  "A Riposte that was going to be a critical hit anyway gets the critical bonus twice.",
+  "Shields can roll two new stats: Parry Chance and Riposte Damage. Block and Parry now show with your other stats in the Gear window.",
+  "Holy Knight, two new passives that are always on and take no slot: Unshaken Guard (Auras: more parries, longer stuns) and Answering Light (Elemental Attack: holy light bursts from every parry, stronger Ripostes, and allies can use the opening too).",
+  "Warden, two of his own: Iron Rebuke (Shieldcraft: more parries, and the enemies around the attacker are hurt and stunned) and Bramble Riposte (Briar: thorns shoot out of the ground on every parry, and stronger Ripostes).",
+  "Tree of Life: Shield Strike, Stalwart, Shield Wall and Shield Mastery also add parry chance.",
+  "Blocking a blow no longer flashes your hero red as if it had hurt. Hits spark with a proper star instead of a flat line."
  ]
 }
